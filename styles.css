@@ -1,0 +1,169 @@
+:root {
+  --blue: #1f4ed8;
+  --yellow: #f4d30f;
+  --black: #030813;
+  --light: #dce6ef;
+  --text: #121722;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--text);
+  font-family: "Roboto Slab", serif;
+  background: #f4f4f4;
+}
+.container { width: min(1280px, 92%); margin: 0 auto; }
+
+.site-header { position: sticky; top: 0; z-index: 20; }
+.top-bar { background: #01050b; color: #f5f7ff; font-family: "Montserrat", sans-serif; font-size: 14px; }
+.top-content { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; }
+.menu-bar { background: #020711; border-top: 1px solid #111b2a; }
+.menu-content { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 12px 0; }
+.logo { text-decoration: none; color: var(--blue); font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 54px; letter-spacing: 2px; }
+.nav-links { display: flex; gap: 34px; }
+.nav-links a {
+  color: #f4f7ff;
+  text-decoration: none;
+  font: 700 17px/1 "Montserrat", sans-serif;
+  letter-spacing: .08em;
+  padding-bottom: 8px;
+}
+.nav-links a.active { border-bottom: 3px solid var(--blue); }
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  border: 3px solid var(--yellow);
+  padding: 12px 26px;
+  font: 700 20px/1 "Montserrat", sans-serif;
+  letter-spacing: .05em;
+}
+.btn-filled { background: var(--yellow); color: #121212; }
+.btn-outline { color: #fff; background: transparent; }
+.btn-outline-dark { color: #111; background: transparent; }
+
+.hero {
+  position: relative;
+  min-height: 700px;
+  background: url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=80") center/cover no-repeat;
+}
+.hero-overlay { position: absolute; inset: 0; background: rgba(8, 12, 21, .72); }
+.hero-content { position: relative; z-index: 1; color: #fff; text-align: center; padding: 120px 0 70px; }
+.hero h1 { margin: 0; font: 800 56px/1.1 "Roboto Slab", serif; }
+.hero h1 span { color: var(--blue); }
+.hero h2 { margin: 18px auto; font: 800 49px/1.15 "Roboto Slab", serif; max-width: 1200px; }
+.hero p { margin: 0 auto 28px; max-width: 1100px; font-size: 34px; line-height: 1.4; }
+.hero-actions { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-bottom: 28px; }
+.rating { color: #f8d218; font-size: 42px; }
+.rating span { color: #fff; font-size: 34px; margin-left: 10px; }
+
+.brands { background: #fff; text-align: center; padding: 34px 0; }
+.brands h3 { margin: 4px 0 26px; font: 500 56px/1.2 "Roboto Slab", serif; }
+.brands-grid { display: grid; gap: 20px; grid-template-columns: repeat(5, 1fr); color: #596274; font: 700 34px/1.1 "Montserrat", sans-serif; }
+
+.about-section, .benefits { background: var(--light); padding: 70px 0; }
+.about-grid { display: grid; gap: 38px; grid-template-columns: 1fr 1fr; align-items: center; }
+.about-images { display: grid; gap: 8px; grid-template-columns: 1fr 1fr; }
+.about-images img { width: 100%; height: 220px; object-fit: cover; }
+.about-images img:first-child { grid-column: 1 / 3; height: 360px; }
+.section-label { margin: 0 0 8px; font: 700 28px/1 "Montserrat", sans-serif; letter-spacing: .12em; color: #3c4655; }
+.about-copy h2, .services-section h2, .benefits h2 {
+  margin: 0 0 18px;
+  font: 800 64px/1.15 "Roboto Slab", serif;
+}
+.about-copy h2 span, .services-section h2 span, .benefits h2 span { color: var(--blue); }
+.about-copy p { font-size: 34px; line-height: 1.45; margin: 0 0 18px; }
+.inline-actions { display: flex; gap: 16px; flex-wrap: wrap; }
+
+.services-section { background: #fff; padding: 60px 0; text-align: center; }
+.divider { height: 8px; width: min(760px, 70%); margin: 6px auto 34px; background: var(--yellow); }
+.services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.service-card {
+  min-height: 320px;
+  padding: 20px;
+  color: #fff;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.service-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(7, 11, 20, .48);
+}
+.service-card h3, .service-card .btn { position: relative; z-index: 1; }
+.service-card h3 { margin: 0 0 14px; font: 800 40px/1.15 "Roboto Slab", serif; }
+.s1 { background-image: url("https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=1200&q=80"); }
+.s2 { background-image: url("https://images.unsplash.com/photo-1619642751375-8d6f4cb6b2f7?auto=format&fit=crop&w=1200&q=80"); }
+.s3 { background-image: url("https://images.unsplash.com/photo-1632823471565-1ec6f84ca57a?auto=format&fit=crop&w=1200&q=80"); }
+.s4 { background-image: url("https://images.unsplash.com/photo-1486754735734-325b5831c3ad?auto=format&fit=crop&w=1200&q=80"); grid-column: span 2; }
+.s5 { background-image: url("https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=1200&q=80"); grid-column: span 1; }
+
+.benefits h2 { text-align: center; max-width: 1300px; margin: 0 auto 28px; }
+.benefits-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px 70px; }
+.benefits-grid h3 { margin: 0 0 12px; text-align: center; font: 800 56px/1.12 "Roboto Slab", serif; }
+.benefits-grid p { margin: 0; text-align: center; font-size: 33px; line-height: 1.4; }
+.bottom-actions { display: flex; justify-content: center; gap: 18px; margin-top: 42px; flex-wrap: wrap; }
+
+.reviews { padding: 60px 0; text-align: center; }
+.google { font: 700 56px/1.2 "Montserrat", sans-serif; color: #f0c31b; }
+.google span { color: #222; font-size: 34px; margin: 0 8px; }
+.google strong { color: var(--blue); font-size: 50px; }
+.reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; }
+.reviews-grid blockquote { margin: 0; font-size: 30px; line-height: 1.45; background: #fff; border: 1px solid #e1e1e1; padding: 18px; text-align: left; }
+
+.site-footer { background: #010717; color: #fff; padding: 46px 0 28px; }
+.footer-cta-map { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 34px; }
+.footer-cta { background: #1f4ed8; padding: 34px; text-align: center; }
+.footer-cta h3 { margin: 0 0 14px; font: 800 58px/1.1 "Roboto Slab", serif; }
+.footer-cta p { margin: 0 0 18px; font-size: 33px; }
+.map-placeholder {
+  min-height: 320px;
+  background: linear-gradient(135deg, #d6e8f8, #aac4e0);
+  border: 2px solid #1f4ed8;
+  color: #244871;
+  display: grid;
+  place-items: center;
+  font: 700 44px/1.2 "Montserrat", sans-serif;
+}
+.footer-columns { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 24px; align-items: start; }
+.footer-columns h4 { margin: 0 0 8px; font: 800 42px/1 "Roboto Slab", serif; }
+.footer-columns p, .footer-columns li {
+  margin: 0;
+  list-style: none;
+  font-size: 32px;
+  line-height: 1.5;
+}
+.footer-columns ul { margin: 0; padding: 0; }
+
+@media (max-width: 1320px) {
+  .logo { font-size: 40px; }
+  .btn { font-size: 16px; }
+  .hero h1 { font-size: 42px; }
+  .hero h2 { font-size: 34px; }
+  .hero p, .about-copy p, .benefits-grid p, .footer-cta p, .reviews-grid blockquote, .footer-columns p, .footer-columns li { font-size: 20px; }
+  .about-copy h2, .services-section h2, .benefits h2, .benefits-grid h3, .footer-cta h3 { font-size: 36px; }
+  .brands h3 { font-size: 38px; }
+  .brands-grid { font-size: 24px; }
+  .service-card h3 { font-size: 30px; }
+  .google { font-size: 36px; }
+  .google span { font-size: 24px; }
+  .google strong { font-size: 34px; }
+  .map-placeholder { font-size: 30px; }
+}
+
+@media (max-width: 900px) {
+  .site-header { position: static; }
+  .top-content { font-size: 12px; }
+  .nav-links { display: none; }
+  .about-grid, .services-grid, .benefits-grid, .reviews-grid, .footer-cta-map, .footer-columns, .brands-grid {
+    grid-template-columns: 1fr;
+  }
+  .s4, .s5 { grid-column: auto; }
+}
